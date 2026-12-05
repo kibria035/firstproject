@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Information Form</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <section class="headerSection">
+
+        <h3>
+            Full Stack Web Development With React and Django প্রশিক্ষণ কোর্স
+        </h3>
+
+        <p class="authorName">Md. Golam Kibria</p>
+
+        <div class="headerContent">
+
+            <div class="headerInfo">
+                <h4> Course: React & Django</h4>
+                <h4> name: Personal Information</h4>
+            </div>
+
+            <img src="../firstproject/image/kibria.jpg" alt="Profile Image" class="profileImage">
+
+        </div>
+
+    </section>
+
+    <!-- Form Section -->
+    <div class="formContainer">
+
+        <form action="" method="POST" enctype="multipart/form-data">
+
+            <div class="formGroup">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" required class="inputField">
+            </div>
+
+            <div class="formGroup">
+                <label for="father">Father's Name</label>
+                <input type="text" name="father" id="father" required class="inputField">
+            </div>
+
+            <div class="formGroup">
+                <label for="mother">Mother's Name</label>
+                <input type="text" name="mother" id="mother" class="inputField">
+            </div>
+
+            <div class="formGroup">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" required class="inputField">
+            </div>
+
+            <div class="formGroup">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    name="password"
+                    id="password"
+                    pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}"
+                    title="Must contain 8 characters, uppercase, lowercase, number and special character"
+                    required
+                    class="inputField">
+            </div>
+
+            <div class="formGroup">
+                <label for="mobile">Mobile Number</label>
+                <input
+                    type="tel"
+                    name="mobile"
+                    id="mobile"
+                    required
+                    class="inputField"
+                    pattern="01[3-9][0-9]{8}"
+                    title="Enter a valid 11-digit Bangladesh mobile number">
+            </div>
+
+            <div class="formGroup">
+                <label for="nationality">Nationality</label>
+                <input type="text" name="nationality" id="nationality" required class="inputField">
+            </div>
+
+            <!-- Middle Section -->
+            <div class="middleSection">
+
+                <!-- Left Column -->
+                <div class="formColumn">
+
+                    <div class="formGroup">
+                        <label>Select your Gender</label>
+
+                        <div class="radioGroup">
+                            <label>
+                                <input type="radio" name="gender" value="male" required>
+                                Male
+                            </label>
+
+                            <label>
+                                <input type="radio" name="gender" value="female">
+                                Female
+                            </label>
+
+                            <label>
+                                <input type="radio" name="gender" value="other">
+                                Other
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="division">Select your Division</label>
+
+                        <select name="division" id="division" required>
+                            <option value="">Select</option>
+                            <option value="barisal">Barisal</option>
+                            <option value="chattogram">Chattogram</option>
+                            <option value="dhaka">Dhaka</option>
+                            <option value="khulna">Khulna</option>
+                            <option value="mymensingh">Mymensingh</option>
+                            <option value="rajshahi">Rajshahi</option>
+                            <option value="rangpur">Rangpur</option>
+                            <option value="sylhet">Sylhet</option>
+                        </select>
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="nid">Upload your NID</label>
+                        <input type="file" name="nid" id="nid" accept="image/*,.pdf">
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="signature">Upload your Signature</label>
+                        <input type="file" name="signature" id="signature" accept="image/*">
+                    </div>
+
+                </div>
+
+                <!-- Right Column -->
+                <div class="formColumn">
+
+                    <div class="formGroup">
+                        <label for="qualification">Educational Qualification</label>
+
+                        <select name="qualification" id="qualification" required>
+                            <option value="">Select</option>
+                            <option value="MSC">M.Sc</option>
+                            <option value="BSC">B.Sc</option>
+                            <option value="HSC">HSC</option>
+                            <option value="SSC">SSC</option>
+                        </select>
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="certificate">Upload your last certificate</label>
+                        <input type="file" name="certificate" id="certificate" accept="image/*,.pdf">
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="experience">Upload experience certificate</label>
+                        <input type="file" name="experience" id="experience" accept="image/*,.pdf">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Submit Button -->
+            <div class="btn">
+                <input type="submit" value="Submit">
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Md. Golam Kibria. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
