@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ================= GLOBAL ================= */
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Mulish', sans-serif;
+}
+
+/* ================= HERO BACKGROUND ================= */
+
+.hero-bg {
+  background-image:
+    linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.40)),
+    url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=2000&q=90');
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* ================= DEAL BACKGROUNDS ================= */
+
+.deal-one {
+  background-image: url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1600&q=85');
+}
+
+.deal-two {
+  background-image: url('https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=85');
+}
+
+/* ================= DESTINATION ================= */
+
+.destination {
+  background-size: cover;
+  background-position: center;
+  transition: transform .4s ease;
+}
+
+.destination:hover {
+  transform: scale(1.025);
+}
+
+/* ================= VIDEO ================= */
+
+.video-bg {
+  background-image:
+    linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85');
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* ================= PROMOTION ================= */
+
+.promo-bg {
+  background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85');
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* ================= GLASS EFFECT ================= */
+
+.glass {
+  background: rgba(255,255,255,.83);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* ================= BUTTON ================= */
+
+.orange-btn {
+  background: #F4511E;
+  color: white;
+  transition: all .3s ease;
+}
+
+.orange-btn:hover {
+  background: #d93c0d;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(244,81,30,.25);
+}
+
+/* ================= MOBILE MENU ================= */
+
+.menu-open {
+  display: flex !important;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 767px) {
+  .hero-bg {
+    min-height: 550px;
+  }
+
+  .deal-content {
+    width: 100%;
+  }
+}
+
+
+
+
+/* kfmf.b., .b,b  */
+
+
+
+
+
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Global CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+    padding: 30px 15px;
+}
+
+/* Header Section */
+.headerSection {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    border-top: 5px solid #2563eb;
+}
+
+.headerSection h3 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #1e3a8a;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.authorName {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* Header Content */
+.headerContent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+
+.headerInfo h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #334155;
+}
+
+.profileImage {
+    width: 100px;
+    height: 110px;
+    object-fit: cover;
+    border: 2px solid #2563eb;
+    border-radius: 8px;
+}
+
+/* Form Container */
+.formContainer {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* Form Group */
+.formGroup {
+    margin-bottom: 20px;
+}
+
+.formGroup>label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+.inputField,
+.formGroup select {
+    width: 100%;
+    height: 45px;
+    padding: 10px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    color: #334155;
+    background: #ffffff;
+    transition: 0.3s ease;
+}
+
+.inputField:focus,
+.formGroup select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Middle Section */
+.middleSection {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    margin-top: 15px;
+}
+
+.formColumn {
+    min-width: 0;
+}
+
+/* Radio Group */
+.radioGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.radioGroup label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #475569;
+    cursor: pointer;
+}
+
+.radioGroup input {
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+/* File Input */
+.formGroup input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px dashed #94a3b8;
+    border-radius: 7px;
+    font-size: 12px;
+    background: #f8fafc;
+    cursor: pointer;
+}
+
+/* Submit Button */
+.btn {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.btn input {
+    width: 180px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn input:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .headerSection,
+    .formContainer {
+        padding: 20px;
+    }
+
+    .headerSection h3 {
+        font-size: 19px;
+    }
+
+    .headerContent {
+        gap: 20px;
+    }
+
+    .middleSection {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .btn input {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .headerContent {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .headerSection h3 {
+        font-size: 17px;
+    }
+}
+
