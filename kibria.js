@@ -55,7 +55,7 @@ if(number % 2 ===0)
 
 
 
-let marks=84
+let marks=105
 
 if(marks>=  80){
     console.log("Grade A+")
